@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Выбор автомобиля</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>🚗 Выберите марку автомобиля</h1>
+        <div class="inner" id="cars-container">
+            <!-- Кнопки будут созданы через JS -->
+        </div>
+        <div class="footer">
+            <p>Интерфейс для Telegram бота</p>
+        </div>
+    </div>
+</body>
+</html>
